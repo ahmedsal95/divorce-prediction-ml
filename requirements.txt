@@ -1,0 +1,40 @@
+# Pinned to the exact versions this pipeline was developed and executed with
+# (Python 3.14, macOS/arm64). See README.md for the "if your platform lacks a
+# wheel" fallback (Python 3.11-3.12 is the broadly-supported range for these
+# libraries as of 2025).
+
+# Core
+pandas==3.0.5
+numpy==2.4.6
+scipy==1.18.0
+joblib==1.5.3
+
+# ML
+scikit-learn==1.9.0
+imbalanced-learn==0.14.2
+
+# Gradient boosting
+xgboost==3.4.0
+lightgbm==4.7.0
+catboost==1.2.10
+
+# Deep learning tabular model
+torch==2.13.0
+pytorch-tabnet==4.1.0
+
+# Visualization
+matplotlib==3.11.1
+seaborn==0.13.2
+
+# Interpretability
+shap==0.52.0
+
+# I/O
+openpyxl==3.1.5
+
+# Advanced analyses (run_advanced.py / src/advanced/)
+scikit-survival==0.28.0
+interpret-core==0.7.8
+optuna==5.1.0
+statsmodels==0.15.0
+formulaic==1.2.2

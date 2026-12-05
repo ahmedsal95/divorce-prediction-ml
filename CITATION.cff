@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Divorce Prediction: a Comparative and Interpretable Machine Learning Framework"
+type: software
+authors:
+  - family-names: Salaheldin
+    given-names: Ahmed M.
+    affiliation: "University of Hertfordshire, hosted by GAF, New Capital, Egypt"
+  - family-names: Saleh
+    given-names: Neven
+    affiliation: "Future University in Egypt, Cairo, Egypt"
+license: MIT
+version: 1.0.0
+date-released: 2026-12-05
+keywords:
+  - divorce prediction
+  - machine learning
+  - survival analysis
+  - explainable AI
+  - SHAP
